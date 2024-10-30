@@ -1,0 +1,11 @@
+drops {
+  android_build_drop {
+    build_id: "12574206"
+    target: "pantah_kasan"
+    source_file: "tipc.ko"
+  }
+  dest_file: "trunk-12574206/kasan/tipc.ko"
+  version: "12574206"
+  version_group: "kernel-and-modules"
+  git_project: "device/google/pantah-kernels/6.1"
+}

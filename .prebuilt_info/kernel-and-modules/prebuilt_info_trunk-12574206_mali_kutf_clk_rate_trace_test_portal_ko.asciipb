@@ -1,0 +1,11 @@
+drops {
+  android_build_drop {
+    build_id: "12574206"
+    target: "pantah"
+    source_file: "mali_kutf_clk_rate_trace_test_portal.ko"
+  }
+  dest_file: "trunk-12574206/mali_kutf_clk_rate_trace_test_portal.ko"
+  version: "12574206"
+  version_group: "kernel-and-modules"
+  git_project: "device/google/pantah-kernels/6.1"
+}
