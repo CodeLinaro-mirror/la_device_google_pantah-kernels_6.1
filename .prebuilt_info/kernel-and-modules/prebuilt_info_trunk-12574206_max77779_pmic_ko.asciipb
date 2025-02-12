@@ -1,0 +1,11 @@
+drops {
+  android_build_drop {
+    build_id: "12574206"
+    target: "pantah"
+    source_file: "max77779_pmic.ko"
+  }
+  dest_file: "trunk-12574206/max77779_pmic.ko"
+  version: "12574206"
+  version_group: "kernel-and-modules"
+  git_project: "device/google/pantah-kernels/6.1"
+}

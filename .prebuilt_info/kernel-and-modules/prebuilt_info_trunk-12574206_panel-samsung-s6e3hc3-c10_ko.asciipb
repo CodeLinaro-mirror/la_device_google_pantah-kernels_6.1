@@ -1,0 +1,11 @@
+drops {
+  android_build_drop {
+    build_id: "12574206"
+    target: "pantah"
+    source_file: "panel-samsung-s6e3hc3-c10.ko"
+  }
+  dest_file: "trunk-12574206/panel-samsung-s6e3hc3-c10.ko"
+  version: "12574206"
+  version_group: "kernel-and-modules"
+  git_project: "device/google/pantah-kernels/6.1"
+}
