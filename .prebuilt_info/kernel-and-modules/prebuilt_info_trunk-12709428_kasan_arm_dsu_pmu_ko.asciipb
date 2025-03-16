@@ -1,0 +1,11 @@
+drops {
+  android_build_drop {
+    build_id: "12709428"
+    target: "pantah_kasan"
+    source_file: "arm_dsu_pmu.ko"
+  }
+  dest_file: "trunk-12709428/kasan/arm_dsu_pmu.ko"
+  version: "12709428"
+  version_group: "kernel-and-modules"
+  git_project: "device/google/pantah-kernels/6.1"
+}

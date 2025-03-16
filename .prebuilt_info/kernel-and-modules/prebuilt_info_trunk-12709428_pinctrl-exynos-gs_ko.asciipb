@@ -1,0 +1,11 @@
+drops {
+  android_build_drop {
+    build_id: "12709428"
+    target: "pantah"
+    source_file: "pinctrl-exynos-gs.ko"
+  }
+  dest_file: "trunk-12709428/pinctrl-exynos-gs.ko"
+  version: "12709428"
+  version_group: "kernel-and-modules"
+  git_project: "device/google/pantah-kernels/6.1"
+}
